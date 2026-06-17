@@ -36,4 +36,14 @@ public class MovieService {
         return movieRepository.findById(id)
                 .orElse(null);
     }
+
+	public Object getMovieById(Long id) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	public void addMovie(com.example.spring_mticket.model.Movie movie) {
+		// TODO Auto-generated method stub
+		
+	}
 }
